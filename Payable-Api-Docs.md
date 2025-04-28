@@ -392,7 +392,7 @@ GGSDF1678DWERRERESS3B5E70B1C8AD423
 ## upi账户查询
 
 
-**接口地址**:`/inr/upi`
+**接口地址**:`/payable/upi`
 
 
 **请求方式**:`POST`
